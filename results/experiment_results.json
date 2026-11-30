@@ -1,0 +1,2521 @@
+{
+  "metadata": {
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "n_seeds": 5,
+    "n_train": 2400,
+    "n_eval_per_regime": 600,
+    "elapsed_seconds": 36.29
+  },
+  "main_results": {
+    "Base-CoT": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 84.7,
+          "std": 1.45
+        },
+        "trace_acc": {
+          "mean": 20.0,
+          "std": 4.99
+        },
+        "s1_acc": {
+          "mean": 46.07,
+          "std": 1.72
+        },
+        "s2_acc": {
+          "mean": 37.73,
+          "std": 2.52
+        },
+        "s3_acc": {
+          "mean": 26.8,
+          "std": 2.41
+        },
+        "s4_acc": {
+          "mean": 84.7,
+          "std": 1.45
+        },
+        "L1_Assoc": {
+          "mean": 83.42,
+          "std": 1.27
+        },
+        "L2_Interv": {
+          "mean": 83.99,
+          "std": 2.66
+        },
+        "L3_Counterfact": {
+          "mean": 86.52,
+          "std": 1.7
+        },
+        "L1_Trace": {
+          "mean": 55.43,
+          "std": 12.78
+        },
+        "L2_Trace": {
+          "mean": 5.55,
+          "std": 2.27
+        },
+        "L3_Trace": {
+          "mean": 0.2,
+          "std": 0.27
+        },
+        "rung_conflation_rate": {
+          "mean": 90.78,
+          "std": 4.1
+        },
+        "abduction_acc": {
+          "mean": 1.18,
+          "std": 1.08
+        },
+        "surgery_acc": {
+          "mean": 4.77,
+          "std": 1.16
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 21.7,
+          "std": 0.88
+        },
+        "trace_acc": {
+          "mean": 5.03,
+          "std": 1.24
+        },
+        "s1_acc": {
+          "mean": 35.2,
+          "std": 2.68
+        },
+        "s2_acc": {
+          "mean": 32.5,
+          "std": 2.8
+        },
+        "s3_acc": {
+          "mean": 12.8,
+          "std": 1.91
+        },
+        "s4_acc": {
+          "mean": 21.7,
+          "std": 0.88
+        },
+        "L1_Assoc": {
+          "mean": 23.05,
+          "std": 0.92
+        },
+        "L2_Interv": {
+          "mean": 18.86,
+          "std": 1.41
+        },
+        "L3_Counterfact": {
+          "mean": 22.98,
+          "std": 3.11
+        },
+        "L1_Trace": {
+          "mean": 15.2,
+          "std": 3.06
+        },
+        "L2_Trace": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "L3_Trace": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "rung_conflation_rate": {
+          "mean": 99.62,
+          "std": 0.85
+        },
+        "abduction_acc": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "surgery_acc": {
+          "mean": 0.1,
+          "std": 0.21
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 55.07,
+          "std": 1.85
+        },
+        "trace_acc": {
+          "mean": 2.87,
+          "std": 1.24
+        },
+        "s1_acc": {
+          "mean": 17.33,
+          "std": 3.9
+        },
+        "s2_acc": {
+          "mean": 15.17,
+          "std": 1.84
+        },
+        "s3_acc": {
+          "mean": 19.27,
+          "std": 1.14
+        },
+        "s4_acc": {
+          "mean": 55.07,
+          "std": 1.85
+        },
+        "L1_Assoc": {
+          "mean": 53.43,
+          "std": 2.44
+        },
+        "L2_Interv": {
+          "mean": 48.35,
+          "std": 3.25
+        },
+        "L3_Counterfact": {
+          "mean": 63.45,
+          "std": 4.1
+        },
+        "L1_Trace": {
+          "mean": 7.19,
+          "std": 3.98
+        },
+        "L2_Trace": {
+          "mean": 1.47,
+          "std": 0.59
+        },
+        "L3_Trace": {
+          "mean": 0.1,
+          "std": 0.23
+        },
+        "rung_conflation_rate": {
+          "mean": 79.13,
+          "std": 8.46
+        },
+        "abduction_acc": {
+          "mean": 1.59,
+          "std": 1.36
+        },
+        "surgery_acc": {
+          "mean": 6.12,
+          "std": 2.32
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 49.57,
+          "std": 0.69
+        },
+        "trace_acc": {
+          "mean": 15.37,
+          "std": 3.22
+        },
+        "s1_acc": {
+          "mean": 34.13,
+          "std": 3.58
+        },
+        "s2_acc": {
+          "mean": 31.7,
+          "std": 1.88
+        },
+        "s3_acc": {
+          "mean": 21.47,
+          "std": 1.8
+        },
+        "s4_acc": {
+          "mean": 49.57,
+          "std": 0.69
+        },
+        "L1_Assoc": {
+          "mean": 73.9,
+          "std": 3.81
+        },
+        "L2_Interv": {
+          "mean": 35.2,
+          "std": 2.95
+        },
+        "L3_Counterfact": {
+          "mean": 39.6,
+          "std": 3.36
+        },
+        "L1_Trace": {
+          "mean": 46.14,
+          "std": 9.43
+        },
+        "L2_Trace": {
+          "mean": 0.51,
+          "std": 0.73
+        },
+        "L3_Trace": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "rung_conflation_rate": {
+          "mean": 99.2,
+          "std": 1.23
+        },
+        "abduction_acc": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "surgery_acc": {
+          "mean": 0.5,
+          "std": 0.88
+        }
+      },
+      "ood_gap_id_to_antics": {
+        "mean": 63.0,
+        "std": 2.13
+      },
+      "macro_avg_acc": {
+        "mean": 52.76,
+        "std": 0.28
+      }
+    },
+    "CausalCoT": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 82.43,
+          "std": 1.98
+        },
+        "trace_acc": {
+          "mean": 20.6,
+          "std": 3.89
+        },
+        "s1_acc": {
+          "mean": 48.83,
+          "std": 3.2
+        },
+        "s2_acc": {
+          "mean": 48.4,
+          "std": 2.48
+        },
+        "s3_acc": {
+          "mean": 28.23,
+          "std": 2.48
+        },
+        "s4_acc": {
+          "mean": 82.43,
+          "std": 1.98
+        },
+        "L1_Assoc": {
+          "mean": 83.43,
+          "std": 1.7
+        },
+        "L2_Interv": {
+          "mean": 79.9,
+          "std": 1.29
+        },
+        "L3_Counterfact": {
+          "mean": 83.97,
+          "std": 4.08
+        },
+        "L1_Trace": {
+          "mean": 54.09,
+          "std": 11.77
+        },
+        "L2_Trace": {
+          "mean": 8.05,
+          "std": 1.82
+        },
+        "L3_Trace": {
+          "mean": 1.19,
+          "std": 0.91
+        },
+        "rung_conflation_rate": {
+          "mean": 82.87,
+          "std": 5.72
+        },
+        "abduction_acc": {
+          "mean": 14.57,
+          "std": 6.64
+        },
+        "surgery_acc": {
+          "mean": 7.29,
+          "std": 0.96
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 23.17,
+          "std": 1.02
+        },
+        "trace_acc": {
+          "mean": 5.53,
+          "std": 0.57
+        },
+        "s1_acc": {
+          "mean": 39.2,
+          "std": 1.85
+        },
+        "s2_acc": {
+          "mean": 35.7,
+          "std": 2.21
+        },
+        "s3_acc": {
+          "mean": 13.3,
+          "std": 2.42
+        },
+        "s4_acc": {
+          "mean": 23.17,
+          "std": 1.02
+        },
+        "L1_Assoc": {
+          "mean": 24.14,
+          "std": 1.19
+        },
+        "L2_Interv": {
+          "mean": 19.73,
+          "std": 1.81
+        },
+        "L3_Counterfact": {
+          "mean": 25.34,
+          "std": 3.05
+        },
+        "L1_Trace": {
+          "mean": 16.53,
+          "std": 1.99
+        },
+        "L2_Trace": {
+          "mean": 0.3,
+          "std": 0.27
+        },
+        "L3_Trace": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "rung_conflation_rate": {
+          "mean": 98.38,
+          "std": 1.58
+        },
+        "abduction_acc": {
+          "mean": 1.5,
+          "std": 1.49
+        },
+        "surgery_acc": {
+          "mean": 0.35,
+          "std": 0.33
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 55.23,
+          "std": 2.34
+        },
+        "trace_acc": {
+          "mean": 3.33,
+          "std": 0.81
+        },
+        "s1_acc": {
+          "mean": 21.17,
+          "std": 1.57
+        },
+        "s2_acc": {
+          "mean": 16.57,
+          "std": 1.98
+        },
+        "s3_acc": {
+          "mean": 19.83,
+          "std": 2.42
+        },
+        "s4_acc": {
+          "mean": 55.23,
+          "std": 2.34
+        },
+        "L1_Assoc": {
+          "mean": 52.69,
+          "std": 1.93
+        },
+        "L2_Interv": {
+          "mean": 49.62,
+          "std": 2.57
+        },
+        "L3_Counterfact": {
+          "mean": 63.37,
+          "std": 5.12
+        },
+        "L1_Trace": {
+          "mean": 6.06,
+          "std": 1.83
+        },
+        "L2_Trace": {
+          "mean": 3.55,
+          "std": 2.27
+        },
+        "L3_Trace": {
+          "mean": 0.5,
+          "std": 0.87
+        },
+        "rung_conflation_rate": {
+          "mean": 57.35,
+          "std": 11.46
+        },
+        "abduction_acc": {
+          "mean": 7.53,
+          "std": 4.24
+        },
+        "surgery_acc": {
+          "mean": 10.56,
+          "std": 3.92
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 49.63,
+          "std": 0.99
+        },
+        "trace_acc": {
+          "mean": 14.8,
+          "std": 2.79
+        },
+        "s1_acc": {
+          "mean": 37.43,
+          "std": 1.86
+        },
+        "s2_acc": {
+          "mean": 34.8,
+          "std": 2.31
+        },
+        "s3_acc": {
+          "mean": 21.43,
+          "std": 1.42
+        },
+        "s4_acc": {
+          "mean": 49.63,
+          "std": 0.99
+        },
+        "L1_Assoc": {
+          "mean": 72.43,
+          "std": 3.12
+        },
+        "L2_Interv": {
+          "mean": 35.39,
+          "std": 3.25
+        },
+        "L3_Counterfact": {
+          "mean": 41.04,
+          "std": 4.55
+        },
+        "L1_Trace": {
+          "mean": 43.91,
+          "std": 7.11
+        },
+        "L2_Trace": {
+          "mean": 0.82,
+          "std": 0.78
+        },
+        "L3_Trace": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "rung_conflation_rate": {
+          "mean": 97.53,
+          "std": 2.29
+        },
+        "abduction_acc": {
+          "mean": 1.43,
+          "std": 1.56
+        },
+        "surgery_acc": {
+          "mean": 1.04,
+          "std": 1.02
+        }
+      },
+      "ood_gap_id_to_antics": {
+        "mean": 59.27,
+        "std": 2.24
+      },
+      "macro_avg_acc": {
+        "mean": 52.62,
+        "std": 0.72
+      }
+    },
+    "Outcome-SFT": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 85.53,
+          "std": 1.98
+        },
+        "trace_acc": {
+          "mean": 24.23,
+          "std": 2.75
+        },
+        "s1_acc": {
+          "mean": 94.73,
+          "std": 0.38
+        },
+        "s2_acc": {
+          "mean": 43.7,
+          "std": 2.0
+        },
+        "s3_acc": {
+          "mean": 31.7,
+          "std": 2.77
+        },
+        "s4_acc": {
+          "mean": 85.53,
+          "std": 1.98
+        },
+        "L1_Assoc": {
+          "mean": 83.62,
+          "std": 3.31
+        },
+        "L2_Interv": {
+          "mean": 83.64,
+          "std": 2.56
+        },
+        "L3_Counterfact": {
+          "mean": 89.25,
+          "std": 3.36
+        },
+        "L1_Trace": {
+          "mean": 62.71,
+          "std": 5.79
+        },
+        "L2_Trace": {
+          "mean": 9.7,
+          "std": 2.42
+        },
+        "L3_Trace": {
+          "mean": 1.78,
+          "std": 1.61
+        },
+        "rung_conflation_rate": {
+          "mean": 83.17,
+          "std": 6.17
+        },
+        "abduction_acc": {
+          "mean": 3.35,
+          "std": 1.95
+        },
+        "surgery_acc": {
+          "mean": 11.53,
+          "std": 2.8
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 42.5,
+          "std": 1.62
+        },
+        "trace_acc": {
+          "mean": 8.7,
+          "std": 1.66
+        },
+        "s1_acc": {
+          "mean": 93.37,
+          "std": 0.57
+        },
+        "s2_acc": {
+          "mean": 35.23,
+          "std": 3.82
+        },
+        "s3_acc": {
+          "mean": 16.4,
+          "std": 2.39
+        },
+        "s4_acc": {
+          "mean": 42.5,
+          "std": 1.62
+        },
+        "L1_Assoc": {
+          "mean": 45.84,
+          "std": 3.59
+        },
+        "L2_Interv": {
+          "mean": 35.82,
+          "std": 3.62
+        },
+        "L3_Counterfact": {
+          "mean": 46.13,
+          "std": 4.29
+        },
+        "L1_Trace": {
+          "mean": 25.24,
+          "std": 5.92
+        },
+        "L2_Trace": {
+          "mean": 1.25,
+          "std": 1.75
+        },
+        "L3_Trace": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "rung_conflation_rate": {
+          "mean": 95.88,
+          "std": 4.28
+        },
+        "abduction_acc": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "surgery_acc": {
+          "mean": 2.08,
+          "std": 1.95
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 62.33,
+          "std": 4.26
+        },
+        "trace_acc": {
+          "mean": 9.43,
+          "std": 1.44
+        },
+        "s1_acc": {
+          "mean": 77.17,
+          "std": 1.21
+        },
+        "s2_acc": {
+          "mean": 32.07,
+          "std": 3.15
+        },
+        "s3_acc": {
+          "mean": 29.57,
+          "std": 1.22
+        },
+        "s4_acc": {
+          "mean": 62.33,
+          "std": 4.26
+        },
+        "L1_Assoc": {
+          "mean": 61.58,
+          "std": 4.44
+        },
+        "L2_Interv": {
+          "mean": 56.42,
+          "std": 5.2
+        },
+        "L3_Counterfact": {
+          "mean": 69.01,
+          "std": 4.87
+        },
+        "L1_Trace": {
+          "mean": 20.61,
+          "std": 4.87
+        },
+        "L2_Trace": {
+          "mean": 7.3,
+          "std": 1.64
+        },
+        "L3_Trace": {
+          "mean": 0.69,
+          "std": 0.26
+        },
+        "rung_conflation_rate": {
+          "mean": 56.95,
+          "std": 18.29
+        },
+        "abduction_acc": {
+          "mean": 4.26,
+          "std": 1.74
+        },
+        "surgery_acc": {
+          "mean": 19.71,
+          "std": 3.6
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 59.23,
+          "std": 2.42
+        },
+        "trace_acc": {
+          "mean": 16.73,
+          "std": 1.04
+        },
+        "s1_acc": {
+          "mean": 89.73,
+          "std": 1.22
+        },
+        "s2_acc": {
+          "mean": 34.97,
+          "std": 1.78
+        },
+        "s3_acc": {
+          "mean": 22.0,
+          "std": 1.17
+        },
+        "s4_acc": {
+          "mean": 59.23,
+          "std": 2.42
+        },
+        "L1_Assoc": {
+          "mean": 75.45,
+          "std": 1.1
+        },
+        "L2_Interv": {
+          "mean": 46.52,
+          "std": 4.29
+        },
+        "L3_Counterfact": {
+          "mean": 55.65,
+          "std": 4.84
+        },
+        "L1_Trace": {
+          "mean": 49.53,
+          "std": 4.0
+        },
+        "L2_Trace": {
+          "mean": 1.21,
+          "std": 1.6
+        },
+        "L3_Trace": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "rung_conflation_rate": {
+          "mean": 96.09,
+          "std": 3.77
+        },
+        "abduction_acc": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "surgery_acc": {
+          "mean": 1.89,
+          "std": 1.56
+        }
+      },
+      "ood_gap_id_to_antics": {
+        "mean": 43.03,
+        "std": 2.49
+      },
+      "macro_avg_acc": {
+        "mean": 62.4,
+        "std": 1.97
+      }
+    },
+    "CoT-SFT": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 87.7,
+          "std": 2.34
+        },
+        "trace_acc": {
+          "mean": 63.4,
+          "std": 1.12
+        },
+        "s1_acc": {
+          "mean": 95.37,
+          "std": 0.68
+        },
+        "s2_acc": {
+          "mean": 77.33,
+          "std": 1.7
+        },
+        "s3_acc": {
+          "mean": 68.27,
+          "std": 0.77
+        },
+        "s4_acc": {
+          "mean": 87.7,
+          "std": 2.34
+        },
+        "L1_Assoc": {
+          "mean": 88.54,
+          "std": 3.39
+        },
+        "L2_Interv": {
+          "mean": 85.08,
+          "std": 3.33
+        },
+        "L3_Counterfact": {
+          "mean": 89.46,
+          "std": 2.87
+        },
+        "L1_Trace": {
+          "mean": 85.35,
+          "std": 2.73
+        },
+        "L2_Trace": {
+          "mean": 57.71,
+          "std": 2.24
+        },
+        "L3_Trace": {
+          "mean": 48.17,
+          "std": 1.38
+        },
+        "rung_conflation_rate": {
+          "mean": 26.79,
+          "std": 1.6
+        },
+        "abduction_acc": {
+          "mean": 49.95,
+          "std": 1.25
+        },
+        "surgery_acc": {
+          "mean": 59.04,
+          "std": 1.91
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 50.57,
+          "std": 2.4
+        },
+        "trace_acc": {
+          "mean": 34.67,
+          "std": 2.9
+        },
+        "s1_acc": {
+          "mean": 93.47,
+          "std": 0.92
+        },
+        "s2_acc": {
+          "mean": 64.1,
+          "std": 3.03
+        },
+        "s3_acc": {
+          "mean": 48.1,
+          "std": 1.69
+        },
+        "s4_acc": {
+          "mean": 50.57,
+          "std": 2.4
+        },
+        "L1_Assoc": {
+          "mean": 65.47,
+          "std": 3.9
+        },
+        "L2_Interv": {
+          "mean": 44.23,
+          "std": 7.08
+        },
+        "L3_Counterfact": {
+          "mean": 42.63,
+          "std": 2.64
+        },
+        "L1_Trace": {
+          "mean": 63.91,
+          "std": 3.89
+        },
+        "L2_Trace": {
+          "mean": 29.73,
+          "std": 5.58
+        },
+        "L3_Trace": {
+          "mean": 11.27,
+          "std": 4.26
+        },
+        "rung_conflation_rate": {
+          "mean": 36.62,
+          "std": 2.04
+        },
+        "abduction_acc": {
+          "mean": 12.22,
+          "std": 5.06
+        },
+        "surgery_acc": {
+          "mean": 39.06,
+          "std": 2.1
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 67.7,
+          "std": 2.02
+        },
+        "trace_acc": {
+          "mean": 35.1,
+          "std": 3.53
+        },
+        "s1_acc": {
+          "mean": 82.3,
+          "std": 1.51
+        },
+        "s2_acc": {
+          "mean": 55.5,
+          "std": 4.67
+        },
+        "s3_acc": {
+          "mean": 49.33,
+          "std": 3.76
+        },
+        "s4_acc": {
+          "mean": 67.7,
+          "std": 2.02
+        },
+        "L1_Assoc": {
+          "mean": 73.38,
+          "std": 0.71
+        },
+        "L2_Interv": {
+          "mean": 60.83,
+          "std": 4.73
+        },
+        "L3_Counterfact": {
+          "mean": 69.13,
+          "std": 3.31
+        },
+        "L1_Trace": {
+          "mean": 55.47,
+          "std": 1.67
+        },
+        "L2_Trace": {
+          "mean": 33.82,
+          "std": 6.36
+        },
+        "L3_Trace": {
+          "mean": 16.55,
+          "std": 5.72
+        },
+        "rung_conflation_rate": {
+          "mean": 35.07,
+          "std": 9.54
+        },
+        "abduction_acc": {
+          "mean": 17.95,
+          "std": 5.89
+        },
+        "surgery_acc": {
+          "mean": 37.77,
+          "std": 5.0
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 62.77,
+          "std": 2.83
+        },
+        "trace_acc": {
+          "mean": 41.37,
+          "std": 2.99
+        },
+        "s1_acc": {
+          "mean": 90.13,
+          "std": 1.22
+        },
+        "s2_acc": {
+          "mean": 63.13,
+          "std": 2.72
+        },
+        "s3_acc": {
+          "mean": 51.8,
+          "std": 2.89
+        },
+        "s4_acc": {
+          "mean": 62.77,
+          "std": 2.83
+        },
+        "L1_Assoc": {
+          "mean": 81.11,
+          "std": 2.17
+        },
+        "L2_Interv": {
+          "mean": 52.58,
+          "std": 7.21
+        },
+        "L3_Counterfact": {
+          "mean": 54.61,
+          "std": 3.12
+        },
+        "L1_Trace": {
+          "mean": 76.31,
+          "std": 2.65
+        },
+        "L2_Trace": {
+          "mean": 32.99,
+          "std": 6.62
+        },
+        "L3_Trace": {
+          "mean": 15.36,
+          "std": 2.79
+        },
+        "rung_conflation_rate": {
+          "mean": 37.09,
+          "std": 2.92
+        },
+        "abduction_acc": {
+          "mean": 16.06,
+          "std": 3.23
+        },
+        "surgery_acc": {
+          "mean": 38.49,
+          "std": 3.02
+        }
+      },
+      "ood_gap_id_to_antics": {
+        "mean": 37.13,
+        "std": 2.68
+      },
+      "macro_avg_acc": {
+        "mean": 67.18,
+        "std": 1.86
+      }
+    },
+    "Traj-DPO": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 87.8,
+          "std": 1.8
+        },
+        "trace_acc": {
+          "mean": 74.7,
+          "std": 1.27
+        },
+        "s1_acc": {
+          "mean": 94.73,
+          "std": 0.8
+        },
+        "s2_acc": {
+          "mean": 88.73,
+          "std": 1.02
+        },
+        "s3_acc": {
+          "mean": 80.6,
+          "std": 1.27
+        },
+        "s4_acc": {
+          "mean": 87.8,
+          "std": 1.8
+        },
+        "L1_Assoc": {
+          "mean": 88.29,
+          "std": 2.06
+        },
+        "L2_Interv": {
+          "mean": 84.53,
+          "std": 3.14
+        },
+        "L3_Counterfact": {
+          "mean": 90.57,
+          "std": 2.84
+        },
+        "L1_Trace": {
+          "mean": 84.46,
+          "std": 1.96
+        },
+        "L2_Trace": {
+          "mean": 65.7,
+          "std": 2.38
+        },
+        "L3_Trace": {
+          "mean": 74.3,
+          "std": 2.87
+        },
+        "rung_conflation_rate": {
+          "mean": 2.38,
+          "std": 0.78
+        },
+        "abduction_acc": {
+          "mean": 76.36,
+          "std": 2.73
+        },
+        "surgery_acc": {
+          "mean": 78.56,
+          "std": 2.59
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 51.03,
+          "std": 1.56
+        },
+        "trace_acc": {
+          "mean": 41.4,
+          "std": 1.35
+        },
+        "s1_acc": {
+          "mean": 92.93,
+          "std": 0.98
+        },
+        "s2_acc": {
+          "mean": 73.1,
+          "std": 2.22
+        },
+        "s3_acc": {
+          "mean": 58.03,
+          "std": 2.37
+        },
+        "s4_acc": {
+          "mean": 51.03,
+          "std": 1.56
+        },
+        "L1_Assoc": {
+          "mean": 61.81,
+          "std": 5.44
+        },
+        "L2_Interv": {
+          "mean": 45.31,
+          "std": 4.51
+        },
+        "L3_Counterfact": {
+          "mean": 46.57,
+          "std": 5.09
+        },
+        "L1_Trace": {
+          "mean": 59.96,
+          "std": 5.19
+        },
+        "L2_Trace": {
+          "mean": 34.19,
+          "std": 3.74
+        },
+        "L3_Trace": {
+          "mean": 30.78,
+          "std": 5.16
+        },
+        "rung_conflation_rate": {
+          "mean": 3.52,
+          "std": 0.76
+        },
+        "abduction_acc": {
+          "mean": 32.81,
+          "std": 4.32
+        },
+        "surgery_acc": {
+          "mean": 55.89,
+          "std": 3.69
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 67.2,
+          "std": 2.25
+        },
+        "trace_acc": {
+          "mean": 41.8,
+          "std": 2.46
+        },
+        "s1_acc": {
+          "mean": 80.6,
+          "std": 1.73
+        },
+        "s2_acc": {
+          "mean": 62.57,
+          "std": 2.26
+        },
+        "s3_acc": {
+          "mean": 57.5,
+          "std": 2.61
+        },
+        "s4_acc": {
+          "mean": 67.2,
+          "std": 2.25
+        },
+        "L1_Assoc": {
+          "mean": 70.21,
+          "std": 1.47
+        },
+        "L2_Interv": {
+          "mean": 62.15,
+          "std": 4.14
+        },
+        "L3_Counterfact": {
+          "mean": 69.44,
+          "std": 4.73
+        },
+        "L1_Trace": {
+          "mean": 50.84,
+          "std": 2.08
+        },
+        "L2_Trace": {
+          "mean": 40.18,
+          "std": 2.81
+        },
+        "L3_Trace": {
+          "mean": 34.61,
+          "std": 5.12
+        },
+        "rung_conflation_rate": {
+          "mean": 1.14,
+          "std": 0.22
+        },
+        "abduction_acc": {
+          "mean": 37.41,
+          "std": 6.35
+        },
+        "surgery_acc": {
+          "mean": 54.93,
+          "std": 2.76
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 64.43,
+          "std": 2.7
+        },
+        "trace_acc": {
+          "mean": 49.07,
+          "std": 2.27
+        },
+        "s1_acc": {
+          "mean": 89.43,
+          "std": 1.46
+        },
+        "s2_acc": {
+          "mean": 71.7,
+          "std": 1.95
+        },
+        "s3_acc": {
+          "mean": 62.07,
+          "std": 2.19
+        },
+        "s4_acc": {
+          "mean": 64.43,
+          "std": 2.7
+        },
+        "L1_Assoc": {
+          "mean": 80.97,
+          "std": 2.35
+        },
+        "L2_Interv": {
+          "mean": 53.43,
+          "std": 4.66
+        },
+        "L3_Counterfact": {
+          "mean": 58.95,
+          "std": 2.91
+        },
+        "L1_Trace": {
+          "mean": 75.26,
+          "std": 2.6
+        },
+        "L2_Trace": {
+          "mean": 36.36,
+          "std": 4.45
+        },
+        "L3_Trace": {
+          "mean": 35.87,
+          "std": 0.43
+        },
+        "rung_conflation_rate": {
+          "mean": 5.62,
+          "std": 1.51
+        },
+        "abduction_acc": {
+          "mean": 37.26,
+          "std": 0.87
+        },
+        "surgery_acc": {
+          "mean": 55.07,
+          "std": 2.63
+        }
+      },
+      "ood_gap_id_to_antics": {
+        "mean": 36.77,
+        "std": 0.84
+      },
+      "macro_avg_acc": {
+        "mean": 67.62,
+        "std": 1.58
+      }
+    },
+    "Step-DPO": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 87.63,
+          "std": 2.2
+        },
+        "trace_acc": {
+          "mean": 75.33,
+          "std": 2.2
+        },
+        "s1_acc": {
+          "mean": 94.9,
+          "std": 0.79
+        },
+        "s2_acc": {
+          "mean": 89.37,
+          "std": 1.43
+        },
+        "s3_acc": {
+          "mean": 81.43,
+          "std": 2.45
+        },
+        "s4_acc": {
+          "mean": 87.63,
+          "std": 2.2
+        },
+        "L1_Assoc": {
+          "mean": 88.04,
+          "std": 2.94
+        },
+        "L2_Interv": {
+          "mean": 84.15,
+          "std": 3.37
+        },
+        "L3_Counterfact": {
+          "mean": 90.76,
+          "std": 2.66
+        },
+        "L1_Trace": {
+          "mean": 84.82,
+          "std": 2.25
+        },
+        "L2_Trace": {
+          "mean": 66.68,
+          "std": 4.35
+        },
+        "L3_Trace": {
+          "mean": 74.79,
+          "std": 3.1
+        },
+        "rung_conflation_rate": {
+          "mean": 2.18,
+          "std": 0.83
+        },
+        "abduction_acc": {
+          "mean": 76.85,
+          "std": 3.69
+        },
+        "surgery_acc": {
+          "mean": 79.66,
+          "std": 3.58
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 55.63,
+          "std": 2.07
+        },
+        "trace_acc": {
+          "mean": 45.97,
+          "std": 2.02
+        },
+        "s1_acc": {
+          "mean": 92.83,
+          "std": 0.7
+        },
+        "s2_acc": {
+          "mean": 75.2,
+          "std": 1.83
+        },
+        "s3_acc": {
+          "mean": 61.07,
+          "std": 1.35
+        },
+        "s4_acc": {
+          "mean": 55.63,
+          "std": 2.07
+        },
+        "L1_Assoc": {
+          "mean": 65.76,
+          "std": 3.89
+        },
+        "L2_Interv": {
+          "mean": 48.93,
+          "std": 6.4
+        },
+        "L3_Counterfact": {
+          "mean": 52.77,
+          "std": 1.82
+        },
+        "L1_Trace": {
+          "mean": 64.12,
+          "std": 3.96
+        },
+        "L2_Trace": {
+          "mean": 37.18,
+          "std": 5.12
+        },
+        "L3_Trace": {
+          "mean": 37.28,
+          "std": 2.1
+        },
+        "rung_conflation_rate": {
+          "mean": 3.72,
+          "std": 0.73
+        },
+        "abduction_acc": {
+          "mean": 39.03,
+          "std": 1.78
+        },
+        "surgery_acc": {
+          "mean": 59.07,
+          "std": 2.96
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 68.0,
+          "std": 2.82
+        },
+        "trace_acc": {
+          "mean": 43.27,
+          "std": 3.06
+        },
+        "s1_acc": {
+          "mean": 79.37,
+          "std": 1.3
+        },
+        "s2_acc": {
+          "mean": 62.9,
+          "std": 2.15
+        },
+        "s3_acc": {
+          "mean": 58.77,
+          "std": 3.36
+        },
+        "s4_acc": {
+          "mean": 68.0,
+          "std": 2.82
+        },
+        "L1_Assoc": {
+          "mean": 71.76,
+          "std": 0.89
+        },
+        "L2_Interv": {
+          "mean": 63.71,
+          "std": 5.01
+        },
+        "L3_Counterfact": {
+          "mean": 68.74,
+          "std": 4.43
+        },
+        "L1_Trace": {
+          "mean": 51.88,
+          "std": 3.5
+        },
+        "L2_Trace": {
+          "mean": 42.15,
+          "std": 4.35
+        },
+        "L3_Trace": {
+          "mean": 36.01,
+          "std": 4.92
+        },
+        "rung_conflation_rate": {
+          "mean": 1.09,
+          "std": 0.27
+        },
+        "abduction_acc": {
+          "mean": 38.92,
+          "std": 6.18
+        },
+        "surgery_acc": {
+          "mean": 56.43,
+          "std": 3.77
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 66.13,
+          "std": 2.63
+        },
+        "trace_acc": {
+          "mean": 51.63,
+          "std": 1.45
+        },
+        "s1_acc": {
+          "mean": 89.63,
+          "std": 1.6
+        },
+        "s2_acc": {
+          "mean": 73.87,
+          "std": 1.5
+        },
+        "s3_acc": {
+          "mean": 63.73,
+          "std": 1.53
+        },
+        "s4_acc": {
+          "mean": 66.13,
+          "std": 2.63
+        },
+        "L1_Assoc": {
+          "mean": 80.78,
+          "std": 2.26
+        },
+        "L2_Interv": {
+          "mean": 55.04,
+          "std": 5.24
+        },
+        "L3_Counterfact": {
+          "mean": 62.6,
+          "std": 2.63
+        },
+        "L1_Trace": {
+          "mean": 75.57,
+          "std": 2.1
+        },
+        "L2_Trace": {
+          "mean": 38.86,
+          "std": 4.61
+        },
+        "L3_Trace": {
+          "mean": 40.64,
+          "std": 1.83
+        },
+        "rung_conflation_rate": {
+          "mean": 5.42,
+          "std": 1.19
+        },
+        "abduction_acc": {
+          "mean": 41.84,
+          "std": 1.49
+        },
+        "surgery_acc": {
+          "mean": 57.68,
+          "std": 1.36
+        }
+      },
+      "ood_gap_id_to_antics": {
+        "mean": 32.0,
+        "std": 3.6
+      },
+      "macro_avg_acc": {
+        "mean": 69.35,
+        "std": 1.72
+      }
+    },
+    "Rung-DPO": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 89.27,
+          "std": 2.48
+        },
+        "trace_acc": {
+          "mean": 80.2,
+          "std": 2.59
+        },
+        "s1_acc": {
+          "mean": 95.33,
+          "std": 0.69
+        },
+        "s2_acc": {
+          "mean": 90.77,
+          "std": 0.63
+        },
+        "s3_acc": {
+          "mean": 84.2,
+          "std": 1.56
+        },
+        "s4_acc": {
+          "mean": 89.27,
+          "std": 2.48
+        },
+        "L1_Assoc": {
+          "mean": 88.79,
+          "std": 3.5
+        },
+        "L2_Interv": {
+          "mean": 86.54,
+          "std": 5.62
+        },
+        "L3_Counterfact": {
+          "mean": 92.42,
+          "std": 2.5
+        },
+        "L1_Trace": {
+          "mean": 86.42,
+          "std": 3.13
+        },
+        "L2_Trace": {
+          "mean": 73.8,
+          "std": 5.99
+        },
+        "L3_Trace": {
+          "mean": 80.59,
+          "std": 2.26
+        },
+        "rung_conflation_rate": {
+          "mean": 1.88,
+          "std": 0.3
+        },
+        "abduction_acc": {
+          "mean": 80.69,
+          "std": 2.11
+        },
+        "surgery_acc": {
+          "mean": 83.04,
+          "std": 1.28
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 74.5,
+          "std": 2.46
+        },
+        "trace_acc": {
+          "mean": 65.13,
+          "std": 1.92
+        },
+        "s1_acc": {
+          "mean": 93.17,
+          "std": 0.86
+        },
+        "s2_acc": {
+          "mean": 82.63,
+          "std": 1.22
+        },
+        "s3_acc": {
+          "mean": 72.23,
+          "std": 1.22
+        },
+        "s4_acc": {
+          "mean": 74.5,
+          "std": 2.46
+        },
+        "L1_Assoc": {
+          "mean": 73.9,
+          "std": 2.25
+        },
+        "L2_Interv": {
+          "mean": 74.46,
+          "std": 4.86
+        },
+        "L3_Counterfact": {
+          "mean": 74.99,
+          "std": 2.78
+        },
+        "L1_Trace": {
+          "mean": 72.08,
+          "std": 2.58
+        },
+        "L2_Trace": {
+          "mean": 63.59,
+          "std": 4.18
+        },
+        "L3_Trace": {
+          "mean": 59.82,
+          "std": 1.63
+        },
+        "rung_conflation_rate": {
+          "mean": 3.64,
+          "std": 1.28
+        },
+        "abduction_acc": {
+          "mean": 59.82,
+          "std": 1.63
+        },
+        "surgery_acc": {
+          "mean": 72.07,
+          "std": 1.68
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 81.87,
+          "std": 1.38
+        },
+        "trace_acc": {
+          "mean": 69.37,
+          "std": 3.19
+        },
+        "s1_acc": {
+          "mean": 91.5,
+          "std": 1.38
+        },
+        "s2_acc": {
+          "mean": 82.73,
+          "std": 3.05
+        },
+        "s3_acc": {
+          "mean": 74.77,
+          "std": 3.49
+        },
+        "s4_acc": {
+          "mean": 81.87,
+          "std": 1.38
+        },
+        "L1_Assoc": {
+          "mean": 82.08,
+          "std": 1.53
+        },
+        "L2_Interv": {
+          "mean": 80.51,
+          "std": 1.29
+        },
+        "L3_Counterfact": {
+          "mean": 83.02,
+          "std": 2.96
+        },
+        "L1_Trace": {
+          "mean": 76.53,
+          "std": 2.42
+        },
+        "L2_Trace": {
+          "mean": 65.09,
+          "std": 4.53
+        },
+        "L3_Trace": {
+          "mean": 66.71,
+          "std": 5.98
+        },
+        "rung_conflation_rate": {
+          "mean": 2.32,
+          "std": 1.01
+        },
+        "abduction_acc": {
+          "mean": 66.8,
+          "std": 6.02
+        },
+        "surgery_acc": {
+          "mean": 73.52,
+          "std": 4.16
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 76.53,
+          "std": 1.59
+        },
+        "trace_acc": {
+          "mean": 63.63,
+          "std": 2.46
+        },
+        "s1_acc": {
+          "mean": 89.77,
+          "std": 1.11
+        },
+        "s2_acc": {
+          "mean": 79.67,
+          "std": 1.63
+        },
+        "s3_acc": {
+          "mean": 71.37,
+          "std": 1.94
+        },
+        "s4_acc": {
+          "mean": 76.53,
+          "std": 1.59
+        },
+        "L1_Assoc": {
+          "mean": 82.49,
+          "std": 2.23
+        },
+        "L2_Interv": {
+          "mean": 71.7,
+          "std": 3.47
+        },
+        "L3_Counterfact": {
+          "mean": 75.46,
+          "std": 1.76
+        },
+        "L1_Trace": {
+          "mean": 77.96,
+          "std": 2.21
+        },
+        "L2_Trace": {
+          "mean": 54.45,
+          "std": 4.6
+        },
+        "L3_Trace": {
+          "mean": 58.79,
+          "std": 3.34
+        },
+        "rung_conflation_rate": {
+          "mean": 4.91,
+          "std": 1.29
+        },
+        "abduction_acc": {
+          "mean": 58.88,
+          "std": 3.28
+        },
+        "surgery_acc": {
+          "mean": 67.9,
+          "std": 2.99
+        }
+      },
+      "ood_gap_id_to_antics": {
+        "mean": 14.77,
+        "std": 3.72
+      },
+      "macro_avg_acc": {
+        "mean": 80.54,
+        "std": 1.33
+      }
+    }
+  },
+  "ablation_results": {
+    "Rung-DPO (Full)": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 89.61,
+          "std": 1.83
+        },
+        "trace_acc": {
+          "mean": 80.06,
+          "std": 1.67
+        },
+        "L2_Interv": {
+          "mean": 88.99,
+          "std": 4.13
+        },
+        "L3_Counterfact": {
+          "mean": 93.06,
+          "std": 3.04
+        },
+        "rung_conflation_rate": {
+          "mean": 1.72,
+          "std": 0.29
+        },
+        "abduction_acc": {
+          "mean": 80.8,
+          "std": 2.02
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 75.61,
+          "std": 2.66
+        },
+        "trace_acc": {
+          "mean": 65.5,
+          "std": 2.59
+        },
+        "L2_Interv": {
+          "mean": 76.15,
+          "std": 5.83
+        },
+        "L3_Counterfact": {
+          "mean": 76.92,
+          "std": 1.25
+        },
+        "rung_conflation_rate": {
+          "mean": 3.61,
+          "std": 0.78
+        },
+        "abduction_acc": {
+          "mean": 60.4,
+          "std": 2.02
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 81.72,
+          "std": 1.78
+        },
+        "trace_acc": {
+          "mean": 69.33,
+          "std": 4.5
+        },
+        "L2_Interv": {
+          "mean": 81.14,
+          "std": 0.79
+        },
+        "L3_Counterfact": {
+          "mean": 82.29,
+          "std": 3.93
+        },
+        "rung_conflation_rate": {
+          "mean": 2.4,
+          "std": 1.4
+        },
+        "abduction_acc": {
+          "mean": 64.39,
+          "std": 6.95
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 77.0,
+          "std": 2.03
+        },
+        "trace_acc": {
+          "mean": 65.39,
+          "std": 0.63
+        },
+        "L2_Interv": {
+          "mean": 73.34,
+          "std": 3.31
+        },
+        "L3_Counterfact": {
+          "mean": 75.77,
+          "std": 0.67
+        },
+        "rung_conflation_rate": {
+          "mean": 4.68,
+          "std": 0.98
+        },
+        "abduction_acc": {
+          "mean": 60.96,
+          "std": 1.66
+        }
+      },
+      "ood_gap": {
+        "mean": 14.0,
+        "std": 3.56
+      },
+      "macro_avg": {
+        "mean": 80.99,
+        "std": 1.65
+      }
+    },
+    "w/o Isomorphism Invariance (L_inv)": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 87.89,
+          "std": 1.08
+        },
+        "trace_acc": {
+          "mean": 74.44,
+          "std": 0.98
+        },
+        "L2_Interv": {
+          "mean": 86.4,
+          "std": 0.61
+        },
+        "L3_Counterfact": {
+          "mean": 90.78,
+          "std": 4.36
+        },
+        "rung_conflation_rate": {
+          "mean": 2.22,
+          "std": 0.91
+        },
+        "abduction_acc": {
+          "mean": 73.91,
+          "std": 3.79
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 56.67,
+          "std": 2.73
+        },
+        "trace_acc": {
+          "mean": 46.61,
+          "std": 2.71
+        },
+        "L2_Interv": {
+          "mean": 48.5,
+          "std": 6.16
+        },
+        "L3_Counterfact": {
+          "mean": 54.53,
+          "std": 3.07
+        },
+        "rung_conflation_rate": {
+          "mean": 3.93,
+          "std": 0.87
+        },
+        "abduction_acc": {
+          "mean": 40.13,
+          "std": 1.7
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 67.78,
+          "std": 3.17
+        },
+        "trace_acc": {
+          "mean": 43.94,
+          "std": 4.08
+        },
+        "L2_Interv": {
+          "mean": 62.94,
+          "std": 4.91
+        },
+        "L3_Counterfact": {
+          "mean": 69.1,
+          "std": 5.81
+        },
+        "rung_conflation_rate": {
+          "mean": 1.15,
+          "std": 0.5
+        },
+        "abduction_acc": {
+          "mean": 39.97,
+          "std": 6.91
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 66.22,
+          "std": 2.69
+        },
+        "trace_acc": {
+          "mean": 52.11,
+          "std": 2.52
+        },
+        "L2_Interv": {
+          "mean": 54.96,
+          "std": 6.5
+        },
+        "L3_Counterfact": {
+          "mean": 63.31,
+          "std": 0.93
+        },
+        "rung_conflation_rate": {
+          "mean": 5.92,
+          "std": 1.15
+        },
+        "abduction_acc": {
+          "mean": 42.55,
+          "std": 2.1
+        }
+      },
+      "ood_gap": {
+        "mean": 31.22,
+        "std": 2.11
+      },
+      "macro_avg": {
+        "mean": 69.64,
+        "std": 2.29
+      }
+    },
+    "w/o Rung-Violation Margin (gamma_rung)": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 88.67,
+          "std": 1.61
+        },
+        "trace_acc": {
+          "mean": 76.94,
+          "std": 1.77
+        },
+        "L2_Interv": {
+          "mean": 87.7,
+          "std": 3.52
+        },
+        "L3_Counterfact": {
+          "mean": 90.74,
+          "std": 2.93
+        },
+        "rung_conflation_rate": {
+          "mean": 1.64,
+          "std": 0.18
+        },
+        "abduction_acc": {
+          "mean": 76.31,
+          "std": 0.7
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 73.22,
+          "std": 3.62
+        },
+        "trace_acc": {
+          "mean": 62.17,
+          "std": 4.01
+        },
+        "L2_Interv": {
+          "mean": 75.5,
+          "std": 6.89
+        },
+        "L3_Counterfact": {
+          "mean": 73.01,
+          "std": 1.3
+        },
+        "rung_conflation_rate": {
+          "mean": 3.53,
+          "std": 1.06
+        },
+        "abduction_acc": {
+          "mean": 56.51,
+          "std": 2.72
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 79.56,
+          "std": 2.08
+        },
+        "trace_acc": {
+          "mean": 65.22,
+          "std": 2.75
+        },
+        "L2_Interv": {
+          "mean": 80.48,
+          "std": 0.94
+        },
+        "L3_Counterfact": {
+          "mean": 79.29,
+          "std": 5.72
+        },
+        "rung_conflation_rate": {
+          "mean": 2.23,
+          "std": 1.54
+        },
+        "abduction_acc": {
+          "mean": 59.86,
+          "std": 6.18
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 74.94,
+          "std": 1.75
+        },
+        "trace_acc": {
+          "mean": 61.67,
+          "std": 0.29
+        },
+        "L2_Interv": {
+          "mean": 74.0,
+          "std": 4.1
+        },
+        "L3_Counterfact": {
+          "mean": 71.36,
+          "std": 2.25
+        },
+        "rung_conflation_rate": {
+          "mean": 4.25,
+          "std": 1.21
+        },
+        "abduction_acc": {
+          "mean": 54.69,
+          "std": 3.11
+        }
+      },
+      "ood_gap": {
+        "mean": 15.44,
+        "std": 4.38
+      },
+      "macro_avg": {
+        "mean": 79.1,
+        "std": 1.81
+      }
+    },
+    "w/o Abduction Verifier (nu_2)": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 86.17,
+          "std": 1.01
+        },
+        "trace_acc": {
+          "mean": 67.61,
+          "std": 1.95
+        },
+        "L2_Interv": {
+          "mean": 88.12,
+          "std": 3.33
+        },
+        "L3_Counterfact": {
+          "mean": 82.34,
+          "std": 4.69
+        },
+        "rung_conflation_rate": {
+          "mean": 19.5,
+          "std": 5.76
+        },
+        "abduction_acc": {
+          "mean": 44.96,
+          "std": 5.32
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 69.22,
+          "std": 2.53
+        },
+        "trace_acc": {
+          "mean": 53.06,
+          "std": 4.4
+        },
+        "L2_Interv": {
+          "mean": 73.34,
+          "std": 7.63
+        },
+        "L3_Counterfact": {
+          "mean": 62.1,
+          "std": 2.74
+        },
+        "rung_conflation_rate": {
+          "mean": 25.11,
+          "std": 2.94
+        },
+        "abduction_acc": {
+          "mean": 30.03,
+          "std": 6.08
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 76.11,
+          "std": 2.18
+        },
+        "trace_acc": {
+          "mean": 56.33,
+          "std": 5.49
+        },
+        "L2_Interv": {
+          "mean": 78.86,
+          "std": 1.5
+        },
+        "L3_Counterfact": {
+          "mean": 69.72,
+          "std": 5.51
+        },
+        "rung_conflation_rate": {
+          "mean": 24.43,
+          "std": 8.36
+        },
+        "abduction_acc": {
+          "mean": 29.12,
+          "std": 9.69
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 74.28,
+          "std": 1.99
+        },
+        "trace_acc": {
+          "mean": 54.72,
+          "std": 1.26
+        },
+        "L2_Interv": {
+          "mean": 71.53,
+          "std": 3.55
+        },
+        "L3_Counterfact": {
+          "mean": 69.38,
+          "std": 0.97
+        },
+        "rung_conflation_rate": {
+          "mean": 25.24,
+          "std": 4.85
+        },
+        "abduction_acc": {
+          "mean": 30.57,
+          "std": 4.97
+        }
+      },
+      "ood_gap": {
+        "mean": 16.94,
+        "std": 1.92
+      },
+      "macro_avg": {
+        "mean": 76.44,
+        "std": 1.83
+      }
+    },
+    "w/o Prefix Forking (Full-Trace DPO)": {
+      "id_cs": {
+        "final_acc": {
+          "mean": 89.11,
+          "std": 2.02
+        },
+        "trace_acc": {
+          "mean": 76.89,
+          "std": 2.22
+        },
+        "L2_Interv": {
+          "mean": 87.38,
+          "std": 3.54
+        },
+        "L3_Counterfact": {
+          "mean": 91.75,
+          "std": 3.58
+        },
+        "rung_conflation_rate": {
+          "mean": 1.72,
+          "std": 0.29
+        },
+        "abduction_acc": {
+          "mean": 75.64,
+          "std": 1.45
+        }
+      },
+      "ood_antics": {
+        "final_acc": {
+          "mean": 72.0,
+          "std": 2.77
+        },
+        "trace_acc": {
+          "mean": 61.17,
+          "std": 2.77
+        },
+        "L2_Interv": {
+          "mean": 73.37,
+          "std": 5.38
+        },
+        "L3_Counterfact": {
+          "mean": 70.7,
+          "std": 1.64
+        },
+        "rung_conflation_rate": {
+          "mean": 3.05,
+          "std": 0.69
+        },
+        "abduction_acc": {
+          "mean": 54.53,
+          "std": 1.58
+        }
+      },
+      "ood_sym": {
+        "final_acc": {
+          "mean": 79.33,
+          "std": 3.0
+        },
+        "trace_acc": {
+          "mean": 64.72,
+          "std": 4.13
+        },
+        "L2_Interv": {
+          "mean": 79.52,
+          "std": 2.02
+        },
+        "L3_Counterfact": {
+          "mean": 79.32,
+          "std": 6.83
+        },
+        "rung_conflation_rate": {
+          "mean": 2.39,
+          "std": 1.17
+        },
+        "abduction_acc": {
+          "mean": 59.21,
+          "std": 7.55
+        }
+      },
+      "corr2cause": {
+        "final_acc": {
+          "mean": 74.33,
+          "std": 1.89
+        },
+        "trace_acc": {
+          "mean": 61.5,
+          "std": 0.76
+        },
+        "L2_Interv": {
+          "mean": 72.5,
+          "std": 4.15
+        },
+        "L3_Counterfact": {
+          "mean": 70.7,
+          "std": 1.04
+        },
+        "rung_conflation_rate": {
+          "mean": 4.25,
+          "std": 1.01
+        },
+        "abduction_acc": {
+          "mean": 53.34,
+          "std": 3.68
+        }
+      },
+      "ood_gap": {
+        "mean": 17.11,
+        "std": 4.1
+      },
+      "macro_avg": {
+        "mean": 78.69,
+        "std": 1.86
+      }
+    }
+  },
+  "sample_efficiency": {
+    "budgets": [
+      100,
+      250,
+      500,
+      1000,
+      1600,
+      2400
+    ],
+    "methods": {
+      "CoT-SFT": {
+        "mean": [
+          69.59,
+          69.59,
+          69.59,
+          69.59,
+          69.59,
+          69.59
+        ],
+        "std": [
+          1.86,
+          1.86,
+          1.86,
+          1.86,
+          1.86,
+          1.86
+        ]
+      },
+      "Traj-DPO": {
+        "mean": [
+          64.35,
+          63.83,
+          63.65,
+          66.35,
+          67.87,
+          68.89
+        ],
+        "std": [
+          1.7,
+          2.33,
+          2.06,
+          1.45,
+          2.04,
+          1.56
+        ]
+      },
+      "Step-DPO": {
+        "mean": [
+          65.22,
+          65.37,
+          65.54,
+          67.43,
+          68.59,
+          69.46
+        ],
+        "std": [
+          1.9,
+          1.86,
+          1.94,
+          2.19,
+          2.28,
+          2.09
+        ]
+      },
+      "Rung-DPO": {
+        "mean": [
+          67.74,
+          70.39,
+          72.98,
+          75.31,
+          77.43,
+          80.59
+        ],
+        "std": [
+          2.18,
+          1.39,
+          0.9,
+          0.95,
+          1.46,
+          1.03
+        ]
+      }
+    }
+  },
+  "gradient_snr_theorem1": {
+    "chain_lengths": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      10
+    ],
+    "traj_dpo_grad_var": [
+      14482.081,
+      30661.951,
+      52207.928,
+      110536.392,
+      188209.676,
+      284397.301
+    ],
+    "rung_dpo_grad_var": [
+      74850.893,
+      77844.929,
+      80838.964,
+      86827.036,
+      92815.107,
+      98803.179
+    ],
+    "traj_dpo_snr": [
+      0.508,
+      0.356,
+      0.276,
+      0.193,
+      0.15,
+      0.123
+    ],
+    "rung_dpo_snr": [
+      0.428,
+      0.416,
+      0.404,
+      0.382,
+      0.363,
+      0.345
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+# Core scientific stack
+numpy>=1.26.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+
+# LLM QLoRA fine-tuning & inference (install CUDA-enabled torch separately first)
+transformers>=4.48.0
+peft>=0.14.0
+accelerate>=1.2.0
+bitsandbytes>=0.45.0
+safetensors>=0.4.5
+huggingface_hub>=0.26.0

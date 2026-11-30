@@ -1,0 +1,20 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+*.egg-info/
+
+# Downloaded model weights & LoRA checkpoints
+models/
+*.safetensors
+*.bin
+
+# Raw downloaded datasets (re-fetch via scripts/download_cladder.py)
+data/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
